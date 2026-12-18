@@ -1,0 +1,37 @@
+{
+  "day2": {
+    "total_cached_frames": 10679,
+    "train": 9411,
+    "buffer": 200,
+    "val": 1068
+  },
+  "day1_test": {
+    "total_frames": 4680
+  },
+  "night1_test": {
+    "total_frames": 1051
+  },
+  "day2_fixed_val_subset": {
+    "frames_per_condition": 200,
+    "conditions": [
+      "clean",
+      "lowlight",
+      "blur",
+      "both"
+    ]
+  },
+  "degradation_curve_subset": {
+    "frames": 500,
+    "gammas": [
+      1.0,
+      1.5,
+      2.2
+    ],
+    "blur": "15px length, 30 deg",
+    "note": "gamma=1.0 still includes blur"
+  },
+  "generation_scripts": [
+    "scripts/build_phase2_splits.py",
+    "scripts/build_final_eval_splits.py"
+  ]
+}

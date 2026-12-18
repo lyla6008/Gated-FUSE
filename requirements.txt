@@ -1,0 +1,13 @@
+# Core dependencies used by the released training/evaluation scripts.
+# Tested with Python 3.10 and CUDA 12.1 wheels (torch==2.3.1+cu121).
+torch==2.3.1
+torchvision==0.18.1
+numpy==2.2.6
+opencv-python-headless==5.1.0.95
+matplotlib==3.10.9
+h5py==3.16.0
+hdf5plugin==7.1.0
+blosc2==4.3.3
+Pillow==12.3.0
+loralib==0.1.2
+tqdm==4.70.1
